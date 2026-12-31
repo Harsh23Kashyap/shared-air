@@ -2,11 +2,11 @@
 
 [Interactive conflict coordination desk](https://harsh23kashyap.github.io/shared-air/)
 
-Authored finite planning model motivated by Pedro Bustamante and coauthors, *Unassigned Spectrum: An Institutional Analysis of Radio Spectrum Management*, TPRC2023. [NSF-hosted source](https://par.nsf.gov/servlets/purl/10525348). The source is a qualitative institutional analysis. It does not provide this graph model or measured radio outcomes.
+Authored finite planning model motivated by Pedro Bustamante and coauthors, *Unassigned Spectrum: An Institutional Analysis of Radio Spectrum Management*, TPRC 2023. [NSF-hosted source](https://par.nsf.gov/servlets/purl/10525348). The source is a qualitative institutional analysis. It does not provide this graph model or measured radio outcomes.
 
 ## Reproduce
 
-Python3.12+ and Node24, standard libraries only:
+Python 3.12+ and Node 24, standard libraries only:
 
 ```sh
 python verify_release.py
@@ -15,7 +15,7 @@ node --check site/app.mjs
 python -m http.server 8000 --directory site
 ```
 
-The verifier recomputes the59049scenario census, compares first/fresh bytes, checks all1048576admissible completions with a separate set-based reference and checks frozen hashes. The browser solver matches every saved scenario. No RF hardware, credentials or telemetry are used. Notes remain in browser storage and receipts download locally.
+The verifier recomputes the census of 59049 scenarios, compares first/fresh bytes, checks all 1048576 admissible completions with a separate set-based reference and checks frozen hashes. The browser solver matches every saved scenario. No RF hardware, credentials or telemetry are used. Notes remain in browser storage and receipts download locally.
 
 ## What the model says
 
@@ -25,4 +25,4 @@ These are complete finite authored scenario counts, not frequencies of real inte
 
 ## Interface verification limits
 
-Native desktop/390pxphone controls, pair edits, presets, selected schedules, note save/reload/clear, finite reveal, all disclosures and actual receipt download checked. Spoken screen reader, OS-level reduced-motion behavior,200%zoom, exhaustive contrast and user study remain incomplete. No performance score is claimed without a successful report. The original paper is cited but not redistributed or relicensed.
+Checks on desktop and a 390 px phone covered pair edits, presets, schedule selection, saving, reloading and clearing notes, the finite reveal, disclosures and receipt downloads. Spoken screen reader, OS-level reduced-motion behavior, 200% zoom, exhaustive contrast and user study remain incomplete. No performance score is claimed without a successful report. The original paper is cited but not redistributed or relicensed.
